@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amys-grill-dover.netlify.app/sitemap.xml
